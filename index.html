@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RW Personalized Tools by Donce</title>
+    <link rel="icon" href="logo.ico" >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="tooplate-nexus-brew.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Static patterns -->
+    <div class="static-pattern"></div>
+    <div class="hex-pattern"></div>
+    
+    <!-- Animated background shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+    
+    <!-- Grid overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">RW Personalized Tools</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">下载</a></li>
+                <li><a href="#gong" class="nav-link">功能</a></li>
+                <li><a href="#about" class="nav-link">演示</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1 class="hero-title">RW Personalized Tools</h1>
+        <p class="hero-subtitle">RW个性化工具</p>
+        <p class="hero-subtitle">by Donce</p>
+        <div class="hero-buttons">
+            <a href="javascript:alert('点击确定跳转。密码:eojh');window.location.href='https://doncer.lanzouu.com/ipsmu4ikprch'" class="cta-button">下载Windows安装包</a>
+            <a href="https://qm.qq.com/cgi-bin/qm/qr?k=9N3OKEPh1-gw-8cw_5H4zCGN5r-xAxan&jump_from=webapi&authKey=akFfIB4rwfBntyD1g2cC+wzIbujdiq4XDXRDdZomD2gYnryfTLGzW3ZObCH89Qo4" class="cta-button cta-secondary">加入QQ群</a>
+        </div>
+    </section>
+    
+
+
+    <!-- Specialty Section -->
+    <section id="gong">
+        <h2 class="glitch">gong</h2>
+        <div class="specialty-grid">
+            <div class="specialty-card">
+                <div class="specialty-badge">Community Edition</div>
+                <div class="specialty-icon">PIC</div>
+                <h3>更换壁纸</h3>
+                <p>可以对RW的所有壁纸进行更换，包括启动页面，主页面</p>
+            </div>
+            
+            <div class="specialty-card">
+                <div class="specialty-badge">Community Edition</div>
+                <div class="specialty-icon">🎵</div>
+                <h3>更换音乐</h3>
+                <p>可对RW的主界面进行更换 *dav格式</p>
+            </div>
+            
+            <div class="specialty-card">
+                <div class="specialty-badge">Community Edition</div>
+                <div class="specialty-icon">字</div>
+                <h3>更换字体</h3>
+                <p>可对RW的字体进行更换 </p>
+            </div>
+            
+            <div class="specialty-card">
+                <div class="specialty-badge">Professional Edition</div>
+                <div class="specialty-icon">🔮</div>
+                <h3>从预设开始</h3>
+                <p>制作、备份预设，使备份、更换更简易 *暂未开放，开发中</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="glitch">演示</h2>
+        
+        <div class="about-tabs">
+            <button class="tab-button active" onclick="showTab('story')">更换壁纸</button>
+            <button class="tab-button" onclick="showTab('mission')">更换音乐</button>
+            <button class="tab-button" onclick="showTab('technology')">更换字体</button>
+        </div>
+        
+        <div id="story" class="tab-content active">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>更换壁纸</h3>
+                    
+                </div>
+                <div class="about-image">
+                    <img src="images/bizhi.png" alt="bizhi">
+                </div>
+            </div>
+        </div>
+        
+        <div id="mission" class="tab-content">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>更换音乐</h3>
+                    
+                </div>
+                <div class="about-image">
+                    <img src="images/music.png" alt="music">
+                </div>
+            </div>
+        </div>
+        
+        <div id="technology" class="tab-content">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>更换音乐</h3>
+                    
+                <div class="about-image">
+                    <img src="images/zi.png" >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+            <div class="contact-info">
+                <h3>Q&A</h3>
+                <div class="info-item">
+                    <div class="info-icon">R</div>
+                    <div class="info-text">
+                        <strong>为什么要做RPT？</strong><br>
+                        为了让广大玩家更换RW壁纸，我做了这个<br>
+                        
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">B</div>
+                    <div class="info-text">
+                        <strong>关于作者Donce</strong><br>
+                        一个会编程的业余玩家
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <strong>邮箱</strong><br>
+                        412477343@qq.com
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">Q</div>
+                    <div class="info-text">
+                        <strong>交流群</strong><br>
+                        QQ:1103972092<br>
+                
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://space.bilibili.com/3461566806624928/" class="social-link">BILIBILI</a>
+                    <a href="https://qm.qq.com/cgi-bin/qm/qr?k=9N3OKEPh1-gw-8cw_5H4zCGN5r-xAxan&jump_from=webapi&authKey=akFfIB4rwfBntyD1g2cC+wzIbujdiq4XDXRDdZomD2gYnryfTLGzW3ZObCH89Qo4" class="social-link">QQ群</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="https://donce-cqg.github.io/donce.github.io/">官网</a>
+                <a href="https://space.bilibili.com/3461566806624928/">BILIBILI</a>
+            </div>
+            <div class="copyright">
+            © 2026 Donce. All rights reserved. 
+        </div>
+    </footer>
+    
+<script src="tooplate-nexus-scripts.js"></script>
+</body>
+</html>
